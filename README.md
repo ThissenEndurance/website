@@ -3,6 +3,9 @@
 Plain HTML and CSS. No build step: upload this folder to any web host and it works. Live at https://thissenendurance.com through GitHub Pages (`CNAME` holds the domain).
 
 - `index.html`: homepage text and structure. Search for "NEXT RACE" to change the next race.
+- `about.html`, `partners.html`, `coaching.html`: the other pages. The race calendar is in `partners.html` (search "RACE CALENDAR").
+- When there is room for new athletes, search "COACHING STATUS" in `index.html` and `coaching.html`.
+- The menu and footer are repeated in every page: change them in all four.
 - `style.css`: all styling. Colours are at the top under `:root`.
 - `img/`, `video/`, `fonts/`: files used by the page.
 
@@ -14,4 +17,4 @@ Plain HTML and CSS. No build step: upload this folder to any web host and it wor
 - Partner order: ETF first, then Fortes, Sportgeneeskunde Midden Nederland, Movement Solutions, Leeuwen2Wielers.
 
 ## Still to add
-About, Partners and Coaching pages, Dutch version, blog.
+Dutch version, blog, mom's story on the Coaching page.
