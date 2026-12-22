@@ -221,3 +221,11 @@ h3{margin:0;font:700 26px/1.1 var(--display)}
   html{scroll-padding-top:104px}
   .four,.steps,.line,.offer{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Play button, only visible when a video could not start by itself */
+.play{position:absolute;z-index:2;right:12px;top:12px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(13,13,14,.7);cursor:pointer}
+.play::before{content:"";position:absolute;left:17px;top:13px;border:9px solid transparent;border-left:14px solid #fff;border-right:0}
+.play[hidden]{display:none}
+.hero.sub .media>.play{width:44px;height:44px}
+.hero::after,.strip div::after{pointer-events:none}
+@media(max-width:760px){.hero.sub .media{position:relative;inset:auto}}

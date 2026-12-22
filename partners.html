@@ -33,7 +33,7 @@
 
 <main id="main">
 <section class="hero sub">
-  <div class="media"><video src="video/partners.mp4" poster="img/partners.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+  <div class="media"><video src="video/partners.mp4" poster="img/partners.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
   <div class="wrap">
     <h1>Part of the journey</h1>
     <p class="lead">From first race to pro, together.</p>
@@ -115,20 +115,6 @@
     <span>© 2026 Thissen Endurance Racing</span>
   </div>
 </footer>
-<script>
-// Play the videos only while they are on screen, and never for visitors who prefer less motion.
-{
-  const videos = document.querySelectorAll('video[loop]');
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const watcher = new IntersectionObserver(items => {
-      for (const { target, isIntersecting } of items) {
-        if (isIntersecting) target.play().catch(() => {});
-        else target.pause();
-      }
-    });
-    videos.forEach(v => watcher.observe(v));
-  }
-}
-</script>
+<script src="video.js"></script>
 </body>
 </html>

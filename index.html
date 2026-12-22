@@ -64,9 +64,9 @@
 </section>
 
 <section class="strip" aria-label="Swim, bike, run">
-  <div><video src="video/swim.mp4" poster="img/swim.jpg" muted loop playsinline preload="none" aria-label="Dylan swimming laps in a pool"></video><span>Swim.</span></div>
-  <div><video src="video/bike.mp4" poster="img/bike.jpg" muted loop playsinline preload="none" aria-label="Dylan riding his time trial bike"></video><span>Bike.</span></div>
-  <div><video src="video/run.mp4" poster="img/run.jpg" muted loop playsinline preload="none" aria-label="Dylan running towards the camera"></video><span>Run.</span></div>
+  <div><video src="video/swim.mp4" poster="img/swim.jpg" muted loop playsinline preload="metadata" aria-label="Dylan swimming laps in a pool"></video><span>Swim.</span></div>
+  <div><video src="video/bike.mp4" poster="img/bike.jpg" muted loop playsinline preload="metadata" aria-label="Dylan riding his time trial bike"></video><span>Bike.</span></div>
+  <div><video src="video/run.mp4" poster="img/run.jpg" muted loop playsinline preload="metadata" aria-label="Dylan running towards the camera"></video><span>Run.</span></div>
 </section>
 
 <section class="partners wrap" id="partners">
@@ -119,20 +119,6 @@
   </div>
 </footer>
 
-<script>
-// Play the videos only while they are on screen, and never for visitors who prefer less motion.
-{
-  const videos = document.querySelectorAll('.strip video');
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const watcher = new IntersectionObserver(items => {
-      for (const { target, isIntersecting } of items) {
-        if (isIntersecting) target.play().catch(() => {});
-        else target.pause();
-      }
-    });
-    videos.forEach(v => watcher.observe(v));
-  }
-}
-</script>
+<script src="video.js"></script>
 </body>
 </html>
