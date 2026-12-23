@@ -241,3 +241,6 @@ nav a{white-space:nowrap}
 /* Homepage photo: keep the text clear of it on small laptops and tablets */
 @media(min-width:761px) and (max-width:1150px){.hero picture{left:71%}}
 @media(min-width:761px) and (max-width:960px){.hero picture{left:79%}.hero:not(.sub) .wrap p{max-width:44vw}}
+
+.mail b{display:block;font-size:14px;font-weight:500}
+@media(max-width:560px){.mail .btn{width:100%;padding-inline:18px;font-size:clamp(14px,4.3vw,16px)}}
